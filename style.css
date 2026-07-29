@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+}
+
+#timer{
+    color: black;
+    font-size: 70px;
+    margin-bottom: 30px;
+}
+
+#btn,
+#reset{
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#btn{
+    background-color: rgba(180, 180, 180, 0.438);
+}
+
+#reset{
+    background-color: rgba(180, 180, 180, 0.438);
+}
+
+#progress-container{
+    width: 350px;
+    height: 18px;
+    border: 2px solid black;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+#progress-bar{
+    width: 100%;
+    height: 100%;
+    background-color:green;
+    transition: width 1s linear;
+}
